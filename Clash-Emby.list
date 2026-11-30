@@ -3,6 +3,7 @@
 # REPO:https://raw.githubusercontent.com/newtamax/OwnRules/master/Clash-Emby.list
 
 # > Owner-Emby
+DOMAIN,mygo3.agagag.eu.org
 DOMAIN,tv.luyuyun.com
 DOMAIN-SUFFIX,cn2gias.uk
 DOMAIN-SUFFIX,oceancloud.asia
