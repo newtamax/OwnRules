@@ -1,5 +1,5 @@
 # 直连补充列表(国内域名不解析时，防止走代理使用)
-# Version:202611011
+# Version:202611301
 # REPO:https://raw.githubusercontent.com/newtamax/OwnRules/master/Clash-Direct.list
 
 # > namespace
@@ -25,6 +25,8 @@ DOMAIN,finderv1.video.qq.com
 DOMAIN,finderks.video.qq.com
 
 # > Cinema
+DOMAIN,mygo.agagag.eu.org
+DOMAIN,mygo2.agagag.eu.org
 DOMAIN-SUFFIX,paoluma.de
 DOMAIN-SUFFIX,lyrebirsemby.online
 DOMAIN-SUFFIX,sntp.me
