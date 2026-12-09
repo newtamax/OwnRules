@@ -1,5 +1,5 @@
 # 代理补充列表
-# Version:202611261
+# Version:202612091
 # REPO:https://raw.githubusercontent.com/newtamax/OwnRules/master/Clash-Proxy.list
 
 # > airport
@@ -40,6 +40,7 @@ DOMAIN-SUFFIX,linkcube.org
 DOMAIN-SUFFIX,xn--9kqz23b19z.com
 DOMAIN-SUFFIX,hokkaido-toyoni.com
 DOMAIN-SUFFIX,sakana.homes
+DOMAIN-SUFFIX,69yun69.com
 DOMAIN-KEYWORD,qingfengyun
 DOMAIN-KEYWORD,flowercloud
 DOMAIN,sub.asailor.org
