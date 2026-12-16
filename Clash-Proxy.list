@@ -1,5 +1,5 @@
 # 代理补充列表
-# Version:202612151
+# Version:202612161
 # REPO:https://raw.githubusercontent.com/newtamax/OwnRules/master/Clash-Proxy.list
 
 # > airport
@@ -129,6 +129,7 @@ DOMAIN-SUFFIX,fanmingming.cn
 DOMAIN-SUFFIX,247kan.com
 DOMAIN-SUFFIX,usvisascheduling.com
 DOMAIN-SUFFIX,jrkan.com
+DOMAIN-SUFFIX,kanmovie.com.cn
 DOMAIN,music.gdstudio.xyz
 DOMAIN-KEYWORD,histar
 DOMAIN-KEYWORD,missav
