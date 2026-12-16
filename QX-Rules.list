@@ -1,5 +1,5 @@
 #TITLE=QX-Rules
-#VER=202612161
+#VER=202612162
 #URL=https://github.com/newtamax/OwnRules/raw/master/QX-Rules.list
 #    https://raw.githubusercontent.com/newtamax/OwnRules/refs/heads/master/QX-Rules.list
 #    https://cdn.jsdelivr.net/gh/newtamax/OwnRules@master/QX-Rules.list
@@ -800,6 +800,7 @@ DOMAIN-SUFFIX,fanmingming.cn,PROXY
 DOMAIN-SUFFIX,247kan.com,PROXY
 DOMAIN-SUFFIX,jrkan.com,PROXY
 DOMAIN-SUFFIX,kanmovie.com.cn,PROXY
+DOMAIN-SUFFIX,zip0.com,PROXY
 DOMAIN,music.gdstudio.xyz,PROXY
 DOMAIN-KEYWORD,histar,PROXY
 DOMAIN-KEYWORD,missav,PROXY
