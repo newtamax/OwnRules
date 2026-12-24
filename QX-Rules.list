@@ -1,5 +1,5 @@
 #TITLE=QX-Rules
-#VER=202612241
+#VER=202612242
 #URL=https://github.com/newtamax/OwnRules/raw/master/QX-Rules.list
 #    https://raw.githubusercontent.com/newtamax/OwnRules/refs/heads/master/QX-Rules.list
 #    https://cdn.jsdelivr.net/gh/newtamax/OwnRules@master/QX-Rules.list
@@ -741,6 +741,7 @@ DOMAIN-SUFFIX,search-sharp.com,PROXY
 DOMAIN-SUFFIX,bufanche.com,PROXY
 DOMAIN-SUFFIX,ttartisan.com.tw,🇹🇼 台湾
 DOMAIN-SUFFIX,redteago.com,PROXY
+DOMAIN-SUFFIX,mesimgo.com,PROXY
 DOMAIN-SUFFIX,typdm.tydevice.com,REJECT
 DOMAIN-SUFFIX,zzhc.vnet.cn,REJECT
 DOMAIN-SUFFIX,fxltsbl.com,REJECT
