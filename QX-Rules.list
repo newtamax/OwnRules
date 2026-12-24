@@ -1,5 +1,5 @@
 #TITLE=QX-Rules
-#VER=202612162
+#VER=202612241
 #URL=https://github.com/newtamax/OwnRules/raw/master/QX-Rules.list
 #    https://raw.githubusercontent.com/newtamax/OwnRules/refs/heads/master/QX-Rules.list
 #    https://cdn.jsdelivr.net/gh/newtamax/OwnRules@master/QX-Rules.list
@@ -784,6 +784,8 @@ DOMAIN-SUFFIX,okemby.org,🎞️ Owner节点
 DOMAIN-SUFFIX,bbqwq.com,🎞️ Owner节点
 DOMAIN,mygo3.agagag.eu.org,🎞️ Owner节点
 DOMAIN-SUFFIX,69yun69.net,🎞️ Owner节点
+DOMAIN,emby.aurx.top,🎞️ Owner节点
+DOMAIN,cdn.aurx.top,DIRECT
 DOMAIN,mygo.agagag.eu.org,DIRECT
 DOMAIN,mygo2.agagag.eu.org,DIRECT
 DOMAIN-SUFFIX,paoluma.de,DIRECT
