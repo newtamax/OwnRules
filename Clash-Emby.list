@@ -1,9 +1,10 @@
 # 代理补充列表(Owner-Emby)
-# Version:202612091
+# Version:202612241
 # REPO:https://raw.githubusercontent.com/newtamax/OwnRules/master/Clash-Emby.list
 
 # > Owner-Emby
 DOMAIN,mygo3.agagag.eu.org
+DOMAIN,emby.aurx.top
 DOMAIN,tv.luyuyun.com
 DOMAIN-SUFFIX,cn2gias.uk
 DOMAIN-SUFFIX,oceancloud.asia
