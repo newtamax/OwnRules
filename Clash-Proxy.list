@@ -1,5 +1,5 @@
 # 代理补充列表
-# Version:202612241
+# Version:202612271
 # REPO:https://raw.githubusercontent.com/newtamax/OwnRules/master/Clash-Proxy.list
 
 # > airport
@@ -100,6 +100,7 @@ DOMAIN-SUFFIX,redteago.com
 DOMAIN-SUFFIX,ccporg.org
 DOMAIN-SUFFIX,bufanche.com
 DOMAIN-SUFFIX,mesimgo.com
+DOMAIN-SUFFIX,tailscale.com
 DOMAIN-KEYWORD,4pda
 DOMAIN-KEYWORD,mirror
 DOMAIN-KEYWORD,mirrors
