@@ -1,5 +1,5 @@
 # 直连补充列表(国内域名不解析时，防止走代理使用)
-# Version:202612241
+# Version:202612281
 # REPO:https://raw.githubusercontent.com/newtamax/OwnRules/master/Clash-Direct.list
 
 # > namespace
@@ -19,6 +19,8 @@ DOMAIN,auto.liuer.indevs.in
 DOMAIN,auto.embys.dpdns.org
 DOMAIN,auto.dolby.dpdns.org
 DOMAIN-SUFFIX,mhlnf.cn
+IP-CIDR,100.64.0.0/10
+IP-CIDR,192.168.0.0/16
 
 # > qq
 DOMAIN,finderv1.video.qq.com
